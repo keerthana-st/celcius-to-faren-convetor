@@ -1,0 +1,56 @@
+html,
+body{
+   margin: 0;
+   font-family: 'Poppins', sans-serif;
+   background-color:#f5e8ba;
+}
+
+#content div,#content h2{
+    display:flex;
+    justify-content: center;
+    
+}
+
+h2{
+    color:#ffeba7;
+    letter-spacing: 1px;
+}
+input{
+    border-radius: 10px;
+    border: 5px solid rgb(44, 34, 34) ;
+    margin-top:60px;
+    height:2em;
+    width:250px;
+    padding-left:10px;
+    background-color: #ffeba7;
+}
+
+input:active{
+    border:none;
+}
+#content{
+    height:500px;
+    width:400px;
+    margin:200px auto;
+    background-color:#1a1a1c;
+    border-radius:10px;
+    padding:30px;
+}
+button{
+    margin-top: 30px;
+    height: 3em;
+    width: 150px;
+    padding-left:10px;
+    background-color: #ffeba7;
+    border-radius: 10px;
+    border: #1f2029;
+
+}
+button:hover{
+    cursor:pointer;
+}
+#result{
+    color:white;
+    margin-top:20px;
+    font-size:32px;
+}
